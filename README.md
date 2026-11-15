@@ -1,39 +1,18 @@
-# 👋 Hello! I'm Kitaek Lim
+# Hi, I'm Kitaek Lim 👋
 
-### 🕵️‍♂️ Digital Forensics & Software Developer  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=36BCF7&width=435&lines=Digital+Forensics+%7C+Software+Developer" alt="Typing SVG" />
+I build software and develop tools for digital forensics, AI, and AI transformation (AX).
 
-Passionate about **digital forensics, software development, and cybersecurity**.  
-I enjoy analyzing digital evidence, building efficient tools, and exploring new technologies.  
+## Tech Stack
 
----
+- **Languages** · Python, Dart, C
+- **Database** · MongoDB
+- **Cloud & Platforms** · Google Cloud, AWS, Linux, Windows, VMware
 
-## 💻 Tech Stack  
-### 🚀 Languages  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+## GitHub Stats
 
-### 🛠 Frameworks, Tools & Platforms  
-![All Tools](https://img.shields.io/badge/Everything-I%20Can%20Use-Blue?style=for-the-badge)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xoxorr&layout=compact&theme=tokyonight)
 
+## Let's Connect
 
-### ☁ Cloud & OS  
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-
----
-
-## 📊 GitHub Stats  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xoxorr&layout=compact&theme=tokyonight)  
-
----
-
-## 🔗 Let's Connect  
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xoxor0610@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xoxor)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xoxorr)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xoxor)
