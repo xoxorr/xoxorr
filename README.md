@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0E,50:161B22,100:C45127&height=260&section=header&text=ENGINEERING%20THE%20FUTURE&fontSize=35&fontColor=FFFFFF&fontAlignY=42&desc=IM%20GITAEK%20%7C%20ENGINEER&descSize=15&descAlignY=62&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0E,50:161B22,100:C45127&height=260&section=header&text=ENGINEERING%20THE%20FUTURE&fontSize=35&fontColor=FFFFFF&fontAlignY=42&desc=LIM%20KITAEK%20%7C%20ENGINEER&descSize=15&descAlignY=62&animation=fadeIn"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=F07842&center=true&vCenter=true&width=800&lines=The+future+isn't+predicted.+It's+engineered.;Digital+Forensics+%7C+AI+%7C+Automation;Turning+complexity+into+intelligent+systems.;Building+beyond+boundaries." alt="Typing SVG"/>
