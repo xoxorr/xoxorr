@@ -22,12 +22,28 @@ I investigate the past, engineer the present, and build for the future.
 
 <table>
   <tr>
-    <td width="50%"><strong>Digital Forensics</strong><br>Discover the unseen.</td>
-    <td width="50%"><strong>Artificial Intelligence</strong><br>Engineer intelligence.</td>
+    <td width="50%" valign="top">
+      <img src="./assets/fingerprint.svg" width="20" height="20" alt=""><br><br>
+      <strong>Digital Forensics</strong><br>
+      <sub>Discover the unseen.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/brain-circuit.svg" width="20" height="20" alt=""><br><br>
+      <strong>Artificial Intelligence</strong><br>
+      <sub>Engineer intelligence.</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%"><strong>Automation</strong><br>Eliminate inefficiency.</td>
-    <td width="50%"><strong>Software Engineering</strong><br>Build what matters.</td>
+    <td width="50%" valign="top">
+      <img src="./assets/workflow.svg" width="20" height="20" alt=""><br><br>
+      <strong>Automation</strong><br>
+      <sub>Eliminate inefficiency.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/code-2.svg" width="20" height="20" alt=""><br><br>
+      <strong>Software Engineering</strong><br>
+      <sub>Build what matters.</sub>
+    </td>
   </tr>
 </table>
 
@@ -41,10 +57,10 @@ I investigate the past, engineer the present, and build for the future.
 
 ### 04 / CURRENT FRONTIERS
 
-- Autonomous AI Agents
-- AI-Powered Forensic Systems
-- Intelligent Workflow Automation
-- Next-Generation Software
+◉ Autonomous AI Agents  
+◉ AI-Powered Forensic Systems  
+◉ Intelligent Workflow Automation  
+◉ Next-Generation Software  
 
 ---
 
