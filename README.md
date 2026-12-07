@@ -54,9 +54,5 @@ I'm a digital forensics specialist and independent software developer. I build t
 
 ---
 
-<p align="center">
-
-$\color{#ED8957}{\textbf{BUILD. EXPLORE. EVOLVE.}}$
-
-</p>
+<p align="center"><code>BUILD. EXPLORE. EVOLVE.</code></p>
 <p align="center"><sub>The next frontier is waiting.</sub></p>
