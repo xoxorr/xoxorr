@@ -1,14 +1,26 @@
-<p align="center">
-  <img src="./mars.svg" width="460" alt="Grok lifting Mars against a star field">
-</p>
+<!-- ================================================== -->
+<!--                    HERO BANNER                     -->
+<!-- ================================================== -->
 
-<p align="center"><sub>K I T A E K &nbsp; L I M &nbsp; / &nbsp; E N G I N E E R</sub></p>
+<div align="center">
 
-<h1 align="center">THE FUTURE IS ENGINEERED.</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0E,50:161B22,100:C45127&height=260&section=header&text=ENGINEERING%20THE%20FUTURE&fontSize=35&fontColor=FFFFFF&fontAlignY=42&desc=IM%20GITAEK%20%7C%20ENGINEER&descSize=15&descAlignY=62&animation=fadeIn"/>
 
-<p align="center">
-  <strong>Digital Forensics · AI Systems · Workflow Automation</strong>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=F07842&center=true&vCenter=true&width=800&lines=The+future+isn't+predicted.+It's+engineered.;Digital+Forensics+%7C+AI+%7C+Automation;Turning+complexity+into+intelligent+systems.;Building+beyond+boundaries." alt="Typing SVG"/>
+</a>
+
+<br/>
+
+**Digital Forensics Expert · AI & Automation Developer**
+
+<br/>
+
+`INVESTIGATE` · `ENGINEER` · `EVOLVE`
+
+</div>
+
+<br/>
 
 ---
 
